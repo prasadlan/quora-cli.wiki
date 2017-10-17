@@ -7,7 +7,7 @@ The app server can be started by running the command
 
 The server is running at https://localhost:3000
 
-#APIs
+# APIs
 
 The APIs 
  Save new question
@@ -15,7 +15,7 @@ The APIs
  Storing the user data after signup
  Getting the user data to authenticate the login form
 
-#Database
+# Database
 The data is being stored in mongodb. 
 
 We can connect to the mongodb using the command 
