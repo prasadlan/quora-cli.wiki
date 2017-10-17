@@ -16,9 +16,18 @@ The APIs
     * Request-Body{ "question": "What is your name?" }
 
  2. For getting the question from database
+    * url: http://localhost:3000/users/questions
+    * Headers: Content-Type: application/json
 
  3. Storing the user data after signup
+    * url: https://localhost:4200/signup
+    * Headers: Content-Type: application/json
+    * Request: { "username" : "john", "name": "john doe", "email" : "jdoe@abc.com", "password" : "abcdef"}  
+
  4. Getting the user data to authenticate the login form
+    * url: https://localhost:4200/login
+    * Headers: Content-Type: application/json
+    * Request: { "username": "john", password: "abcdef"} 
 
 # Database
 The data is being stored in mongodb. 
