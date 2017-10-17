@@ -11,7 +11,12 @@ The server is running at https://localhost:3000
 
 The APIs 
  1. Save new question
+    * url: http://localhost:3000/users/questions
+    * Headers: Content-Type: application/json
+    * Request-Body{ "question": "What is your name?" }
+
  2. For getting the question from database
+
  3. Storing the user data after signup
  4. Getting the user data to authenticate the login form
 
