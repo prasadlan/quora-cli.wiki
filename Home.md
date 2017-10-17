@@ -10,10 +10,10 @@ The server is running at https://localhost:3000
 # APIs
 
 The APIs 
- Save new question
- For getting the question from database
- Storing the user data after signup
- Getting the user data to authenticate the login form
+ 1. Save new question
+ 2. For getting the question from database
+ 3. Storing the user data after signup
+ 4. Getting the user data to authenticate the login form
 
 # Database
 The data is being stored in mongodb. 
