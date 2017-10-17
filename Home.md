@@ -3,7 +3,8 @@ Welcome to the Quora wiki!
 # App Server
 
 The app server can be started by running the command
- ng serve
+
+        ng serve
 
 The server is running at https://localhost:3000
 
