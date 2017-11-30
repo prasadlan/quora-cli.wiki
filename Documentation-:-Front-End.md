@@ -9,6 +9,7 @@
 8. [Search](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#search)
 9. [Filter Questions Based on Topic](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#filter-questions-based-on-topic)
 10. [Profile](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#profile)
+11. [Logout](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#logout)
 
 ## SignUp
 Create a new account by signing up a new user by following the steps shown below.
@@ -77,6 +78,25 @@ Your comment can now be seen on under the question/answer on home and question p
 
 ## Search
 
+Search is a feature available in all pages where you can search for a specific question based on the question text.
+
+1. Enter the question text you want to search for in the search bar available in navigation bar at the top of every page.
+2. Select the question you're looking for from the autocomplete list overview.
+3. If you want a list of questions which contain the text from search bar, click on <kbd>Search</kbd> icon.
+
+You will be redirected to question page if you choose `step 2`. You will be redirected to a search page with list of questions if you choose `step 3`.
+
 ## Filter Questions Based on Topic
 
+You can find a finite set of topics bookmarked on your home page. You can filter questions based on their topic.
+
+1. Click on any topic from left sub menu to get topic specific questions.
+2. If topic not present in sub menu:
+   1. Enter the topic text in input box that reads `Search For Topics`.
+   2. Click on the topic from autocomplete list overview.
+
 ## Profile
+
+## Logout
+
+Logout of the application by clicking on the user icon on top right of page and then clicking on <kbd>Logout</kbd> menu item.
