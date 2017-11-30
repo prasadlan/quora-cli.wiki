@@ -66,6 +66,14 @@ Follow/Unfollow is a feature on home, question and answer pages. You can follow 
 2. Click <kbd>Following</kbd> link to unfollow a question.
 
 ## Comment
+Comment is feature on home and question pages. On home page you can comment on an answer to a question. On question page you can comment on the question itself.
+
+1. Enter you comment text in the input box with placeholder `Add a comment...` and click on <kbd>Comment</kbd> button.
+
+Your comment can now be seen on under the question/answer on home and question pages of that question. You can also delete or edit your comment.
+
+1. Click on the small menu icon next to your comment and click on <kbd>Delete</kbd> option to delete your comment.
+2. Click on the small menu icon next to your comment and click on <kbd>Edit</kbd> option to edit your comment. Once you edit your comment, click on <kbd>Update</kbd> button to update your changes.
 
 ## Search
 
