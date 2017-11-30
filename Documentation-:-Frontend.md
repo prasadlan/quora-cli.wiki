@@ -1,15 +1,15 @@
 ## Features
-1. [SignUp](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#signup)
-2. [Login](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#login)
-3. [Home](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#home)
-4. [Ask Question](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#ask-question)
-5. [Answer](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#answer)
-6. [Follow/Unfollow](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#followunfollow)
-7. [Comment](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#comment)
-8. [Search](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#search)
-9. [Filter Questions Based on Topic](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#filter-questions-based-on-topic)
-10. [Profile](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#profile)
-11. [Logout](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#logout)
+1. [SignUp](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#signup)
+2. [Login](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#login)
+3. [Home](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#home)
+4. [Ask Question](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#ask-question)
+5. [Answer](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#answer)
+6. [Follow/Unfollow](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#followunfollow)
+7. [Comment](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#comment)
+8. [Search](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#search)
+9. [Filter Questions Based on Topic](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#filter-questions-based-on-topic)
+10. [Profile](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#profile)
+11. [Logout](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#logout)
 
 ## SignUp
 Create a new account by signing up a new user by following the steps shown below.
