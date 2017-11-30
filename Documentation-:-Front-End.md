@@ -4,7 +4,7 @@
 3. [Home](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#home)
 4. [Ask Question](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#ask-question)
 5. [Answer](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#answer)
-6. [Follow/Unfollow](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#follow/unfollow)
+6. [Follow/Unfollow](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#followunfollow)
 7. [Comment](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#comment)
 8. [Search](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#search)
 9. [Filter Questions Based on Topic](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Front-End#filter-questions-based-on-topic)
