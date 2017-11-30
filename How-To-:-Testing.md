@@ -12,6 +12,8 @@ This command compiles the application into an output directory. Tests are execut
 ```sh
 ng test --watch=false
 ```
+This opens a window in the browser with a list of all unit tests and their success/failure statuses.
+
 ## Backend Testing
 [Mocha](https://mochajs.org/) is used for back end testing.
 Install mocha globally
@@ -26,6 +28,7 @@ To run the tests:
 ```sh
 npm test
 ```
+
 ## End-To-End Testing (e2e testing)
 [Protractor](http://www.protractortest.org/#/) is used for end to end testing.
 Install Protractor using the following command:
@@ -36,7 +39,7 @@ To run the tests:
 ```sh
 node e2e
 ```
-The end-to-end tests run pretty quick and it's hard for you to follow the flow. This piece of code snippet helps the tests to slow down so that it's easy for you to observe.
+The end-to-end tests run pretty quick and it can be hard for you to watch what is happening exactly. This piece of code snippet helps the tests to slow down so that it's easy for you to observe.
 ```sh
 var origFn = browser.driver.controlFlow().execute;
 
