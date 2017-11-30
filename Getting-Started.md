@@ -77,7 +77,7 @@ npm install elasticsearch
 npm install jsonwebtoken
 ```
 ### 3. Running application
-Once installation is complete, clone the repository and inside the root directory of the application run the following.
+Once installation is complete, clone the repository and inside the root directory of the application run the following command:
 
 ```sh
 node app.js
