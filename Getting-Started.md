@@ -82,3 +82,4 @@ Once installation is complete, clone the repository and inside the root director
 ```sh
 node app.js
 ```
+The server will running at : http://localhost:3000/
