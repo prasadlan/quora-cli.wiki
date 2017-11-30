@@ -462,35 +462,69 @@ POST
 To comment on a question. The request and response for this API are as follows:
 #### URL
 ```sh
-
+http://localhost:3000/comment/question
 ```
 #### Request Type
 ```sh
-
+POST
 ```
 #### Sample Request
 ```sh
+{
+    "user_id" : "5a1cb3ef8b9b2103f6cce1a9",
+    "question_id": "5a1cb4b38b9b2103f6cce1aa",
+    "comment" : "do i have to give full name?"
+}
 
 ```
 #### Sample Response
 ```sh
+{
+    "success": true,
+    "body": {
+        "__v": 0,
+        "doc_id": "5a1cb4b38b9b2103f6cce1aa",
+        "doc": "question",
+        "comment": "do i have to give full name?",
+        "_id": "5a1cdd413ff6ce005656eae1",
+        "created_on": "2017-11-28T03:51:29.658Z"
+    },
+    "msg": "successfully posted comment for question"
+ }
 
 ```
 ## 2. Comment on answer
 To comment on an answer to a question. The request and response for this API are as follows:
 #### URL
 ```sh
-
+http://localhost:3000/comment/answer
 ```
 #### Request Type
 ```sh
-
+POST
 ```
 #### Sample Request
 ```sh
+{
+    "user_id" : "5a1cb3ef8b9b2103f6cce1a9",
+    "question_id": "5a1cb4b38b9b2103f6cce1aa",
+    "answer_id": "5a1cb7ce8b9b2103f6cce1af",
+    "comment" : "This is a really good answer."
+}
 
 ```
 #### Sample Response
 ```sh
-
+{
+    "success": true,
+    "body": {
+        "__v": 0,
+        "doc_id": "5a1cb7ce8b9b2103f6cce1af",
+        "doc": "answer",
+        "comment": "This is a really good answer.",
+        "_id": "5a1cdd413ff6ce005656eae1",
+        "created_on": "2017-11-28T03:51:29.658Z"
+    },
+    "msg": "successfully posted comment for question"
+ }
 ```
