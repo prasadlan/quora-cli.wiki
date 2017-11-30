@@ -2,7 +2,7 @@
 1. [SignUp](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#signup)
 2. [Login](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#login)
 3. [Home](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#home)
-4. [Ask Question](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#question)
+4. [Ask Question](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#askquestion)
 5. [Answer](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#answer)
 6. [Profile](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#profile)
 7. [Comment](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#comment)
