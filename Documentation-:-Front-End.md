@@ -17,7 +17,7 @@ Create a new account by signing up a new user by following the steps shown below
 2. Enter a unique user name for the user.
 3. Enter a valid email id.
 4. Enter a password
-5. Click Sign Up button to create an account for the user.
+5. Click <kbd>Sign Up</kbd> button to create an account for the user.
 
 Do not forget these credentials as we will use these again for logging in !
 
@@ -26,7 +26,7 @@ Login using the account created above.
 
 1. Enter username `quorauser`.
 2. Enter password `password`.
-3. Click Login button to log in.
+3. Click <kbd>Login</kbd> button to log in.
 
 Invalid credentials will not allow the user to login. Make sure you enter the correct username-password combination.
 
@@ -46,7 +46,7 @@ Question feature is where user can post a new question. This is present as the t
 
 1. Enter question text that needs to be answered.
 2. Select the topic the question belongs to. If topic is not available, enter a topic in the field provided.
-3. Click on Ask Question button to submit the question.
+3. Click on <kbd>Ask Question</kbd> button to submit the question.
 
 The question asked can now be seen on the `Home` page of all users who follow the topic.
 
