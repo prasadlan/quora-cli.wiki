@@ -133,10 +133,10 @@ POST
 #### Sample Request
 ```sh
 {
-  "user_id" : "XYZ",
-  "is_anonymous" : "true", //or false
-  "name" : "Great war started in 1914 and lasted for 3 years!",
-  "question_id" : "5a03d857ba9a7a01f2b69c8d"
+    "user_id" : "XYZ",
+    "is_anonymous" : "true", //or false
+    "name" : "Great war started in 1914 and lasted for 3 years!",
+    "question_id" : "5a03d857ba9a7a01f2b69c8d"
 }
 
 ```
@@ -188,110 +188,272 @@ POST
 To follow a question. The request and response for this API are as follows:
 #### URL
 ```sh
-
+http://localhost:3000/follow/question
 ```
 #### Request Type
 ```sh
-
+POST
 ```
 #### Sample Request
 ```sh
+{
+    "user_id" : "5a1b2b163a7a8835d2343b88",
+    "question_id" : "5a1b4d3d09d1ab4ec671b9d3"
+}
 
 ```
 #### Sample Response
 ```sh
+{
+    "success": true,
+    "body":{
+        “_id": "5a1b2b163a7a8835d2343b88",
+        "name": "surya",
+        "email": "surya",
+        "username": "surya",
+        "password": "$2a$10$QEJJsKjyCXFalnJFsv1aE.waTCfm9Qg92LOt0FpkrE1HEnXB/UCzi",
+        "__v": 0,
+        "created_at": "2017-11-26T20:59:02.207Z",
+        "topics":[
+            {"_id": "5a1b265cfc2b9c32c37d13eb", "topic": "Greek Mythology", "__v": 1, …},
+            {"_id": "5a1b2725fc2b9c32c37d13ee", "topic": "DC Comics", "__v": 0, …},
+            {"_id": "5a1b271cfc2b9c32c37d13ed", "topic": "History", "__v": 27, …}
+        ],
+        "followers":[
+            {"_id": "5a1b2ef599e41137eb531553", "name": "prasanna", "email": "prasanna", "username": "prasanna",…}
+        ],
+        "following":[
+            {"_id": "5a1b2ef599e41137eb531553", "name": "prasanna", "email": "prasanna", "username": "prasanna",…}
+        ]
+    },
+    "msg": "Successfully followed the question."
+}
 
 ```
 ## 2. Follow Topic
 To follow a topic. The request and response for this API are as follows:
 #### URL
 ```sh
-
+http://localhost:3000/follow/topic
 ```
 #### Request Type
 ```sh
-
+POST
 ```
 #### Sample Request
 ```sh
+{
+    "user_id" : "5a1b2ef599e41137eb531553",
+    "topic_id" : "5a1b271cfc2b9c32c37d13ed"
+}
 
 ```
 #### Sample Response
 ```sh
-
+{
+    "success": true,
+    "body":{
+        “_id": "5a1b2b163a7a8835d2343b88",
+        "name": "surya",
+        "email": "surya",
+        "username": "surya",
+        "password": "$2a$10$QEJJsKjyCXFalnJFsv1aE.waTCfm9Qg92LOt0FpkrE1HEnXB/UCzi",
+        "__v": 0,
+        "created_at": "2017-11-26T20:59:02.207Z",
+        "topics":[
+            {"_id": "5a1b265cfc2b9c32c37d13eb", "topic": "Greek Mythology", "__v": 1, …},
+            {"_id": "5a1b2725fc2b9c32c37d13ee", "topic": "DC Comics", "__v": 0, …},
+            {"_id": "5a1b271cfc2b9c32c37d13ed", "topic": "History", "__v": 27, …}
+        ],
+        "followers":[
+            {"_id": "5a1b2ef599e41137eb531553", "name": "prasanna", "email": "prasanna", "username": "prasanna",…}
+        ],
+        "following":[
+            {"_id": "5a1b2ef599e41137eb531553", "name": "prasanna", "email": "prasanna", "username": "prasanna",…}
+        ]
+    },
+    "msg": "Successfully followed the question."
+}
 ```
 ## 3. Follow User
 To follow a user. The request and response for this API are as follows:
 ### URL
 #### URL
 ```sh
-
+http://localhost:3000/follow/user
 ```
 #### Request Type
 ```sh
-
+POST
 ```
 #### Sample Request
 ```sh
-
+{
+    "follow_user_id" : "5a1b2b163a7a8835d2343b88",
+    "user_id" : "5a1b2ef599e41137eb531553"
+}
 ```
 #### Sample Response
 ```sh
-
+{
+    "success": true,
+    "body":{
+        “_id": "5a1b2b163a7a8835d2343b88",
+        "name": "surya",
+        "email": "surya",
+        "username": "surya",
+        "password": "$2a$10$QEJJsKjyCXFalnJFsv1aE.waTCfm9Qg92LOt0FpkrE1HEnXB/UCzi",
+        "__v": 0,
+        "created_at": "2017-11-26T20:59:02.207Z",
+        "topics":[
+            {"_id": "5a1b265cfc2b9c32c37d13eb", "topic": "Greek Mythology", "__v": 1, …},
+            {"_id": "5a1b2725fc2b9c32c37d13ee", "topic": "DC Comics", "__v": 0, …},
+            {"_id": "5a1b271cfc2b9c32c37d13ed", "topic": "History", "__v": 27, …}
+        ],
+        "followers":[
+            {"_id": "5a1b2ef599e41137eb531553", "name": "prasanna", "email": "prasanna", "username": "prasanna",…}
+        ],
+        "following":[
+            {"_id": "5a1b2ef599e41137eb531553", "name": "prasanna", "email": "prasanna", "username": "prasanna",…}
+        ]
+    },
+    "msg": "Successfully followed the question."
+}
 ```
 ## 4. Unfollow Question
 To unfollow a question. The request and response for this API are as follows:
 #### URL
 ```sh
-
+http://localhost:3000/unfollow/question
 ```
 #### Request Type
 ```sh
-
+POST
 ```
 #### Sample Request
 ```sh
+{
+    "user_id" : "5a1b2ef599e41137eb531553",
+    "unfollow_question_id" : "5a1b4d3d09d1ab4ec671b9d3"
+}
 
 ```
 #### Sample Response
 ```sh
-
+{
+    "success": true,
+    "body":{
+        “_id": "5a1b2b163a7a8835d2343b88",
+        "name": "surya",
+        "email": "surya",
+        "username": "surya",
+        "password": "$2a$10$QEJJsKjyCXFalnJFsv1aE.waTCfm9Qg92LOt0FpkrE1HEnXB/UCzi",
+        "__v": 0,
+        "created_at": "2017-11-26T20:59:02.207Z",
+        "topics":[
+            {"_id": "5a1b265cfc2b9c32c37d13eb", "topic": "Greek Mythology", "__v": 1, …},
+            {"_id": "5a1b2725fc2b9c32c37d13ee", "topic": "DC Comics", "__v": 0, …},
+            {"_id": "5a1b271cfc2b9c32c37d13ed", "topic": "History", "__v": 27, …}
+        ],
+        "followers":[
+            {"_id": "5a1b2ef599e41137eb531553", "name": "prasanna", "email": "prasanna", "username": "prasanna",…}
+        ],
+        "following":[
+            {"_id": "5a1b2ef599e41137eb531553", "name": "prasanna", "email": "prasanna", "username": "prasanna",…}
+        ]
+    },
+    "msg": "Successfully followed the question."
+}
 ```
 ## 5. Unfollow Topic
 To unfollow a topic. The request and response for this API are as follows:
 #### URL
 ```sh
-
+http://localhost:3000/unfollow/topic
 ```
 #### Request Type
 ```sh
-
+POST
 ```
 #### Sample Request
 ```sh
+{
+    "user_id" : "5a1b2ef599e41137eb531553",
+    "unfollow_topic_id" : "5a1b271cfc2b9c32c37d13ed"
+}
 
 ```
 #### Sample Response
 ```sh
-
+{
+    "success": true,
+    "body":{
+        “_id": "5a1b2b163a7a8835d2343b88",
+        "name": "surya",
+        "email": "surya",
+        "username": "surya",
+        "password": "$2a$10$QEJJsKjyCXFalnJFsv1aE.waTCfm9Qg92LOt0FpkrE1HEnXB/UCzi",
+        "__v": 0,
+        "created_at": "2017-11-26T20:59:02.207Z",
+        "topics":[
+            {"_id": "5a1b265cfc2b9c32c37d13eb", "topic": "Greek Mythology", "__v": 1, …},
+            {"_id": "5a1b2725fc2b9c32c37d13ee", "topic": "DC Comics", "__v": 0, …},
+            {"_id": "5a1b271cfc2b9c32c37d13ed", "topic": "History", "__v": 27, …}
+        ],
+        "followers":[
+            {"_id": "5a1b2ef599e41137eb531553", "name": "prasanna", "email": "prasanna", "username": "prasanna",…}
+        ],
+        "following":[
+            {"_id": "5a1b2ef599e41137eb531553", "name": "prasanna", "email": "prasanna", "username": "prasanna",…}
+        ]
+    },
+    "msg": "Successfully followed the question."
+}
 ```
 ## 6. Unfollow User
 To unfollow a user. The request and response for this API are as follows:
 #### URL
 ```sh
-
+http://localhost:3000/unfollow/user
 ```
 #### Request Type
 ```sh
-
+POST
 ```
 #### Sample Request
 ```sh
+{
+    "user_id" : "5a1b2b163a7a8835d2343b88",
+    "unfollow_user_id" : "5a1b2ef599e41137eb531553"
+}
 
 ```
 #### Sample Response
 ```sh
-
+{
+    "success": true,
+    "body":{
+        “_id": "5a1b2b163a7a8835d2343b88",
+        "name": "surya",
+        "email": "surya",
+        "username": "surya",
+        "password": "$2a$10$QEJJsKjyCXFalnJFsv1aE.waTCfm9Qg92LOt0FpkrE1HEnXB/UCzi",
+        "__v": 0,
+        "created_at": "2017-11-26T20:59:02.207Z",
+        "topics":[
+            {"_id": "5a1b265cfc2b9c32c37d13eb", "topic": "Greek Mythology", "__v": 1, …},
+            {"_id": "5a1b2725fc2b9c32c37d13ee", "topic": "DC Comics", "__v": 0, …},
+            {"_id": "5a1b271cfc2b9c32c37d13ed", "topic": "History", "__v": 27, …}
+        ],
+        "followers":[
+            {"_id": "5a1b2ef599e41137eb531553", "name": "prasanna", "email": "prasanna", "username": "prasanna",…}
+        ],
+        "following":[
+            {"_id": "5a1b2ef599e41137eb531553", "name": "prasanna", "email": "prasanna", "username": "prasanna",…}
+        ]
+    },
+    "msg": "Successfully followed the question."
+}
 ```
 
 # Comments APIs
