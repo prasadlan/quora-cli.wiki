@@ -4,11 +4,11 @@
 3. [Home](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#home)
 4. [Ask Question](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#ask-question)
 5. [Answer](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#answer)
-6. [Profile](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#profile)
+6. [Follow/Unfollow](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#follow)
 7. [Comment](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#comment)
-8. [Follow/Unfollow](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#follow)
-9. [Search](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#search)
-10. [Filter Questions Based on Topic](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#topic)
+8. [Search](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#search)
+9. [Filter Questions Based on Topic](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#filter-questions-based-on-topic)
+10. [Profile](https://github.com/prasadlan/quora-cli/wiki/Front-End-Documentation#profile)
 
 ## SignUp
 Create a new account by signing up a new user by following the steps shown below.
@@ -19,7 +19,7 @@ Create a new account by signing up a new user by following the steps shown below
 4. Enter a password
 5. Click <kbd>Sign Up</kbd> button to create an account for the user.
 
-Do not forget these credentials as we will use these again for logging in !
+Do not forget these credentials as you will need them again to login !
 
 ## Login
 Login using the account created above.
@@ -42,7 +42,7 @@ Home page is the live feed page where the user can view the list of questions an
 * Search for a question based on the question text.
 
 ## Ask Question
-Question feature is where user can post a new question. This is present as the top element on the Home page, above the list of questions feed.
+Ask question feature is where user can post a new question. This is present as the top element on the Home page, above the list of questions feed.
 
 1. Enter question text that needs to be answered.
 2. Select the topic the question belongs to. If topic is not available, enter a topic in the field provided.
@@ -50,3 +50,25 @@ Question feature is where user can post a new question. This is present as the t
 
 The question asked can now be seen on the `Home` page of all users who follow the topic.
 
+## Answer
+Answer feature is a separate page where you can find a list of questions from the topics followed by you. You can answer questions using this functionality. You can also answer a question from the question page.
+
+1. Click on the <kbd>Answer</kbd> toggle button to view/hide the answer text box for a specific question.
+2. Enter answer text for that question.
+3. Click on <kbd>Submit Answer</kbd> button to submit your answer for the question.
+
+Your answer can be seen on by other users who follow the topic the question belongs to on their home or question page.
+
+## Follow/Unfollow
+Follow/Unfollow is a feature on home, question and answer pages. You can follow a question and in turn the answers posted under it. 
+
+1. Click <kbd>Follow</kbd> link to follow a question.
+2. Click <kbd>Following</kbd> link to unfollow a question.
+
+## Comment
+
+## Search
+
+## Filter Questions Based on Topic
+
+## Profile
