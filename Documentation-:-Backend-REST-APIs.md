@@ -1,6 +1,6 @@
 # User APIs
 
-## 1. User SignUp API
+## 1. User SignUp
 To add a new user. The request and response for this API are as follows:
 #### URL
 ```sh
@@ -18,7 +18,7 @@ To add a new user. The request and response for this API are as follows:
 ```sh
 
 ```
-## 2. User Login API
+## 2. User Login
 To allow registered user to login. The request and response for this API are as follows:
 #### URL
 ```sh
