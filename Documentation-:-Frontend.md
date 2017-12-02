@@ -31,6 +31,8 @@ Login using the account created above.
 2. Enter password `password`.
 3. Click <kbd>Login</kbd> button to log in.
 
+![](https://github.com/prasadlan/quora-cli/blob/ask-question/gifs/login.gif)
+
 Invalid credentials will not allow the user to login. Make sure you enter the correct username-password combination.
 
 ## Home
