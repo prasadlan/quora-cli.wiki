@@ -20,6 +20,8 @@ Create a new account by signing up a new user by following the steps shown below
 4. Enter a password
 5. Click <kbd>Sign Up</kbd> button to create an account for the user.
 
+![](https://github.com/prasadlan/quora-cli/blob/ask-question/gifs/signup.gif)
+
 Do not forget these credentials as you will need them again to login !
 
 ## Login
