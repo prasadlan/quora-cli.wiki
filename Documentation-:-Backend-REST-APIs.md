@@ -72,11 +72,11 @@ POST
 To get a list of all questions. The request and response for this API are as follows:
 #### URL
 ```sh
-
+http://localhost:3000/question/getAll
 ```
 #### Request Type
 ```sh
-
+GET
 ```
 #### Sample Request
 ```sh
@@ -84,7 +84,124 @@ To get a list of all questions. The request and response for this API are as fol
 ```
 #### Sample Response
 ```sh
-
+{
+    "success": true,
+    "body": [
+        {
+            "_id": "5a1cb4b38b9b2103f6cce1aa",
+            "updated_on": "2017-11-28T00:58:27.059Z",
+            "question": "what is your name?",
+            "is_anonymous": true,
+            "user": {
+                "_id": "5a1cb3ef8b9b2103f6cce1a9",
+                "name": "sreeja_new",
+                "email": "sreeja_new@gmail.com",
+                "username": "sreeja_new",
+                "password": "$2a$10$6N.Jfr9TOXnYsQnsXyROj.bwJ2C51f4yopayH5oCFHbe0KODrWQui",
+                "__v": 0,
+                "created_at": "2017-11-28T00:55:11.804Z",
+                "topics": [],
+                "followers": [],
+                "following": []
+            },
+            "__v": 6,
+            "created_on": "2017-11-28T00:58:27.059Z",
+            "comments": [
+                {
+                    "_id": "5a1cb5568b9b2103f6cce1ad",
+                    "doc_id": "5a1cb4b38b9b2103f6cce1aa",
+                    "doc": "question",
+                    "comment": "do i have to give full name?",
+                    "__v": 0,
+                    "created_on": "2017-11-28T01:01:10.509Z"
+                },
+                {
+                    "_id": "5a1cdc8111b744004133f6ff",
+                    "doc_id": "5a1cb4b38b9b2103f6cce1aa",
+                    "doc": "question",
+                    "comment": "do i have to give full name?",
+                    "__v": 0,
+                    "created_on": "2017-11-28T03:48:17.429Z"
+                },
+                {
+                    "_id": "5a1cdd413ff6ce005656eae1",
+                    "doc_id": "5a1cb4b38b9b2103f6cce1aa",
+                    "doc": "question",
+                    "comment": "do i have to give full name?",
+                    "__v": 0,
+                    "created_on": "2017-11-28T03:51:29.658Z"
+                }
+            ],
+            "answers": [
+                {
+                    "_id": "5a1cb7808b9b2103f6cce1ae",
+                    "updated_on": "2017-11-28T01:10:24.210Z",
+                    "is_anonymous": true,
+                    "answer": "This is Sreeja Kannagundla",
+                    "user": null,
+                    "__v": 0,
+                    "created_on": "2017-11-28T01:10:24.207Z",
+                    "comments": []
+                }
+            ],
+            "topics": [],
+            "followers": [
+                {
+                    "_id": "5a1cb3ef8b9b2103f6cce1a9",
+                    "name": "sreeja_new",
+                    "email": "sreeja_new@gmail.com",
+                    "username": "sreeja_new",
+                    "password": "$2a$10$6N.Jfr9TOXnYsQnsXyROj.bwJ2C51f4yopayH5oCFHbe0KODrWQui",
+                    "__v": 0,
+                    "created_at": "2017-11-28T00:55:11.804Z",
+                    "topics": [],
+                    "followers": [],
+                    "following": []
+                }
+            ],
+            "is_answered": false
+        },
+        {
+            "_id": "5a1e3827d0555201522ac868",
+            "updated_on": "2017-11-29T04:31:35.967Z",
+            "question": "Where is moon?",
+            "is_anonymous": false,
+            "user": {
+                "_id": "5a1e37fdd0555201522ac867",
+                "name": "divya",
+                "email": "divya",
+                "username": "divya",
+                "password": "$2a$10$1x7nbdBks2i.QnRS5gkBhuJ4.rt6WyGBm018cpXLBZdtNKYGCwD3y",
+                "__v": 0,
+                "created_at": "2017-11-29T04:30:53.381Z",
+                "topics": [],
+                "followers": [],
+                "following": []
+            },
+            "__v": 0,
+            "created_on": "2017-11-29T04:31:35.967Z",
+            "comments": [],
+            "answers": [],
+            "topics": [],
+            "followers": [
+                {
+                    "_id": "5a1e37fdd0555201522ac867",
+                    "name": "divya",
+                    "email": "divya",
+                    "username": "divya",
+                    "password": "$2a$10$1x7nbdBks2i.QnRS5gkBhuJ4.rt6WyGBm018cpXLBZdtNKYGCwD3y",
+                    "__v": 0,
+                    "created_at": "2017-11-29T04:30:53.381Z",
+                    "topics": [],
+                    "followers": [],
+                    "following": []
+                }
+            ],
+            "is_answered": false
+        }
+    ],
+    "msg": "Successfully retrieved all questions."
+}
 ```
 ## 2. Post New Question
 To post a new question . The request and response for this API are as follows:
