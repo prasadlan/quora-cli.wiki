@@ -4,37 +4,66 @@
 To add a new user. The request and response for this API are as follows:
 #### URL
 ```sh
-
+http://localhost:3000/users/signup
 ```
 #### Request Type
 ```sh
-
+POST
 ```
 #### Sample Request
 ```sh
-
+{
+	"name": "sreejak",
+	"email": "sreejak@gmail.com",
+	"username": "sreejak",
+	"password": "password"
+}
 ```
 #### Sample Response
 ```sh
-
+{
+    "success": true,
+    "token": "token",
+    "user": {
+        "id": "5a256c5d4890f72b383de033",
+        "name": "sreejak",
+        "username": "sreejak",
+        "email": "sreejak@gmail.com",
+        "topics": [],
+        "followers": [],
+        "following": []
+    }
+}
 ```
 ## 2. User Login
 To allow registered user to login. The request and response for this API are as follows:
 #### URL
 ```sh
-
+http://localhost:3000/users/login
 ```
 #### Request Type
 ```sh
-
+POST
 ```
 #### Sample Request
 ```sh
-
+{
+	"username": "sreejak",
+	"password": "password"	
+}
 ```
 #### Sample Response
 ```sh
-
+{
+    "success": true,
+    "token": "JWT eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhIjp7Il9pZCI6IjVhMjU2YzVkNDg5MGY3MmIzODNkZTAzMyIsIm5hbWUiOiJzcmVlamFrIiwiZW1haWwiOiJzcmVlamFrQGdtYWlsLmNvbSIsInVzZXJuYW1lIjoic3JlZWphayIsInBhc3N3b3JkIjoiJDJhJDEwJE5NU3ZPeGJsZXdpNjRnSUZrUEtMY09aTmE1cTZYZW52clNpV2VzZkIvMEpPcEVJSG8vTlFlIiwiX192IjowLCJjcmVhdGVkX2F0IjoiMjAxNy0xMi0wNFQxNTo0MDoxMy45MTNaIiwidG9waWNzIjpbXSwiZm9sbG93ZXJzIjpbXSwiZm9sbG93aW5nIjpbXX0sImlhdCI6MTUxMjQwMjA2OH0.wF0VnIw_Tu3Yq9luuNjdpmnDxR2mVgDOuCUUxeveHdo",
+    "user": {
+        "id": "5a256c5d4890f72b383de033",
+        "name": "sreejak",
+        "username": "sreejak",
+        "email": "sreejak@gmail.com"
+    }
+}
 ```
 
 # Question APIs
