@@ -1,6 +1,6 @@
 # Welcome to the Quora wiki!
 
-##Description
+## Description
 
 This is website that mocks Quora. This project is part of Software Engineering course at University of Florida, Gainesville.
 
