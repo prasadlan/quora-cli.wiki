@@ -4,11 +4,10 @@
 3. [Home](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#home)
 4. [Ask Question](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#ask-question)
 5. [Answer](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#answer)
-6. [Upvote](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#upvote)
-7. [Downvote](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#downvote)
-8. [Comment](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#comment)
-9. [Search](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#search)
-10. [Logout](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#logout)
+6. [Upvote/Downvote](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#upvotedownvote)
+7. [Comment](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#comment)
+8. [Search](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#search)
+9. [Logout](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#logout)
 
 ## SignUp
 Create a new account by signing up a new user by following the steps shown below.
@@ -69,11 +68,7 @@ Answer feature is a separate page where you can find a list of questions from th
 
 Your answer can be seen on by other users who follow the topic the question belongs to on their home or question page.
 
-## Upvote
-
-
-
-## Downvote
+## Upvote/Downvote
 
 
 
