@@ -99,8 +99,6 @@ You can find a finite set of topics bookmarked on your home page. You can filter
    1. Enter the topic text in input box that reads `Search For Topics`.
    2. Click on the topic from autocomplete list overview.
 
-## Profile
-
 ## Logout
 
 ![](https://github.com/prasadlan/quora-cli/blob/bug-fix-search-ui/gifs/logout.gif)
