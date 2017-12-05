@@ -2,7 +2,7 @@
 
 This is website that mocks Quora.
 
-## Technologies used:
+## Technologies Used
 
 ### Frontend
 1. Angular
@@ -13,7 +13,7 @@ Node.js
 1. MongoDB
 2. Elastic Search
 
-# Backend Repository Link
+## Backend Repository Link
 
       Quora Backend : https://github.com/suryaprasanna/quora/tree/develop
 
