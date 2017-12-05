@@ -1,16 +1,23 @@
-Welcome to the Quora wiki!
+# Welcome to the Quora wiki!
 
-# Database
-The data is being stored in mongodb. 
+This is website that mocks Quora.
 
-We can connect to the mongodb using the command 
-
-        "C:\Program Files\MongoDB\Server\3.4\bin\mongod.exe"
-
-Then start the node server using 
-
-         npm start
+### Frontend
+Angular
+TypeScript
+### Backend
+Node.js
+### Database
+MongoDB
+Elastic Search
 
 # Backend Repository Link
 
       Quora Backend : https://github.com/suryaprasanna/quora/tree/develop
+
+##Team Members
+
+1. Sahab Prasad Lanka
+2. Surya Prasanna Kumar Yalla
+3. Divya Yadla
+4. Sreeja Kannagundla
