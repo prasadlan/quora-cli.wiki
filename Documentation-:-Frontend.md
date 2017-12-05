@@ -70,7 +70,7 @@ Your answer can be seen on by other users who follow the topic the question belo
 
 ## Upvote/Downvote
 
-
+![](https://github.com/prasadlan/quora-cli/blob/bug-fix-search-ui/gifs/upvote.gif)
 
 ## Comment
 Comment is feature on home and question pages. On home page you can comment on an answer to a question. On question page you can comment on the question itself.
@@ -91,6 +91,8 @@ Search is a feature available in all pages where you can search for a specific q
 3. If you want a list of questions which contain the text from search bar, click on <kbd>Search</kbd> icon.
 
 You will be redirected to question page if you choose `step 2`. You will be redirected to a search page with list of questions if you choose `step 3`.
+
+![](https://github.com/prasadlan/quora-cli/blob/bug-fix-search-ui/gifs/search.gif)
 
 ## Logout
 
