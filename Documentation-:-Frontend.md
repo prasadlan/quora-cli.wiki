@@ -64,6 +64,8 @@ Answer feature is a separate page where you can find a list of questions from th
 2. Enter answer text for that question.
 3. Click on <kbd>Submit Answer</kbd> button to submit your answer for the question.
 
+![](https://github.com/prasadlan/quora-cli/blob/bug-fix-search-ui/gifs/answer.gif)
+
 Your answer can be seen on by other users who follow the topic the question belongs to on their home or question page.
 
 ## Downvote
