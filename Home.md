@@ -1,17 +1,17 @@
 # Welcome to the Quora wiki!
 
-This is website that mocks Quora.
+##Description
+
+This is website that mocks Quora. This project is part of Software Engineering course at University of Florida, Gainesville.
 
 ## Technologies Used
 
-### Frontend
 1. Angular
 2. TypeScript
-### Backend
-Node.js
-### Database
-1. MongoDB
-2. Elastic Search
+3. Node.js
+4. MongoDB
+5. Elastic Search
+6. Angular Material Design
 
 ## Backend Repository Link
 
