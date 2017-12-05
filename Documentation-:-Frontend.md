@@ -96,6 +96,6 @@ You will be redirected to question page if you choose `step 2`. You will be redi
 
 ## Logout
 
-![](https://github.com/prasadlan/quora-cli/blob/bug-fix-search-ui/gifs/logout.gif)
-
 Logout of the application by clicking on the user icon on top right of page and then clicking on <kbd>Logout</kbd> menu item.
+
+![](https://github.com/prasadlan/quora-cli/blob/bug-fix-search-ui/gifs/logout.gif)
