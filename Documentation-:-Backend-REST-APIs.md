@@ -13,28 +13,32 @@ POST
 #### Sample Request
 ```sh
 {
-	"name": "sreejak",
-	"email": "sreejak@gmail.com",
-	"username": "sreejak",
-	"password": "password"
+   "name":"prasanna",
+   "email":"prasanna",
+   "username":"prasanna",
+   "password":"prasanna"
 }
 ```
 #### Sample Response
 ```sh
 {
-    "success": true,
-    "token": "token",
-    "user": {
-        "id": "5a256c5d4890f72b383de033",
-        "name": "sreejak",
-        "username": "sreejak",
-        "email": "sreejak@gmail.com",
-        "topics": [],
-        "followers": [],
-        "following": []
-    }
+   "success":true,
+   "token":"token",
+   "user":{
+      "id":"5a26467613c4ad63bfbc9880",
+      "name":"prasanna",
+      "username":"prasanna",
+      "email":"prasanna",
+      "followers":[],
+      "following":[]
+   }
 }
+
 ```
+
+#### Status Codes:
+- 200 Success
+- 400 Bad Request
 ## 2. User Login
 To allow registered user to login. The request and response for this API are as follows:
 #### URL
@@ -48,23 +52,29 @@ POST
 #### Sample Request
 ```sh
 {
-	"username": "sreejak",
-	"password": "password"	
+    "username": "prasanna",
+    "password": "prasanna"
 }
 ```
 #### Sample Response
 ```sh
 {
-    "success": true,
-    "token": "JWT eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhIjp7Il9pZCI6IjVhMjU2YzVkNDg5MGY3MmIzODNkZTAzMyIsIm5hbWUiOiJzcmVlamFrIiwiZW1haWwiOiJzcmVlamFrQGdtYWlsLmNvbSIsInVzZXJuYW1lIjoic3JlZWphayIsInBhc3N3b3JkIjoiJDJhJDEwJE5NU3ZPeGJsZXdpNjRnSUZrUEtMY09aTmE1cTZYZW52clNpV2VzZkIvMEpPcEVJSG8vTlFlIiwiX192IjowLCJjcmVhdGVkX2F0IjoiMjAxNy0xMi0wNFQxNTo0MDoxMy45MTNaIiwidG9waWNzIjpbXSwiZm9sbG93ZXJzIjpbXSwiZm9sbG93aW5nIjpbXX0sImlhdCI6MTUxMjQwMjA2OH0.wF0VnIw_Tu3Yq9luuNjdpmnDxR2mVgDOuCUUxeveHdo",
-    "user": {
-        "id": "5a256c5d4890f72b383de033",
-        "name": "sreejak",
-        "username": "sreejak",
-        "email": "sreejak@gmail.com"
-    }
+   "success":true,
+   "token":"JWT eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhIjp7Il9pZCI6IjVhMjY0Njc2MTNjNGFkNjNiZmJjOTg4MCIsIm5hbWUiOiJwcmFzYW5uYSIsImVtYWlsIjoicHJhc2FubmEiLCJ1c2VybmFtZSI6InByYXNhbm5hIiwicGFzc3dvcmQiOiIkMmEkMTAkQWxNRWI0UXRjV2F0VWwxbVpXYkM2ZW9yU0JsZGJuS0plM3FXblZJWGp6a0ZVVHFQT3JHcWkiLCJfX3YiOjAsImNyZWF0ZWRfYXQiOiIyMDE3LTEyLTA1VDA3OjEwOjQ2LjkzNloiLCJ0b3BpY3MiOlsiNWExYjI2NTNmYzJiOWMzMmMzN2QxM2VhIiwiNWExYjI2NjJmYzJiOWMzMmMzN2QxM2VjIiwiNWExYjI3MWNmYzJiOWMzMmMzN2QxM2VkIl0sImZvbGxvd2VycyI6W10sImZvbGxvd2luZyI6W119LCJpYXQiOjE1MTI0NTgyMzR9.i9La45uq4cmWaaPrX8hvpxVYPRMLnAgFZNwYWVkeHaY",
+   "user":{
+      "id":"5a26467613c4ad63bfbc9880",
+      "name":"prasanna",
+      "username":"prasanna",
+      "email":"prasanna"
+   }
 }
 ```
+
+#### Status Code
+- 200 Success
+- 400 Bad Request
+- 403 Forbidden
+- 500 Internal Server Error
 
 # Question APIs
 
@@ -78,10 +88,7 @@ http://localhost:3000/question/getAll
 ```sh
 GET
 ```
-#### Sample Request
-```sh
 
-```
 #### Sample Response
 ```sh
 {
@@ -203,6 +210,11 @@ GET
     "msg": "Successfully retrieved all questions."
 }
 ```
+#### Status Codes:
+- 200 - Success
+- 500 - Internal Server Error
+
+
 ## 2. Post New Question
 To post a new question . The request and response for this API are as follows:
 #### URL
@@ -217,11 +229,11 @@ POST
 ```sh
 {
   "user_id" : "quorauser",
-  "is_anonymous" : "true", //or false
+  "is_anonymous" : true,
   "name" : "When did the great war start ?"
 }
-
 ```
+
 #### Sample Response
 ```sh
 {
@@ -235,8 +247,12 @@ POST
     },
     "msg": "Successfully saved question to db"
 }
-
 ```
+
+#### Status Code
+- 200 - Success
+- 500 - Internal server Error
+
 ## 3. Edit a Question
 To edit/modify an existing question. The request and response for this API are as follows:
 #### URL
@@ -261,8 +277,193 @@ POST
     "success": true,
     "msg": "Updated Successfully"
 }
-
 ```
+#### Status Code
+- 200 Success
+- 400 Bad Request
+- 403 Forbidden
+- 500 Internal Server Error
+
+## 4. Unanswered Questions
+Gets the list of unanswered questions. The request and response for this API are as follows:
+#### URL
+```sh
+http://localhost:3000/question/getUnanswered
+```
+#### Request Type
+```sh
+GET
+```
+
+#### Sample Response
+```sh
+{
+	"success": true,
+	"body": [{
+			"_id": "5a26076564d7ca2e76f16d8f",
+			"updated_on": "2017-12-05T02:41:41.810Z",
+			"question": "sgdfgsdrgsdf",
+			"is_anonymous": false,
+			"user": {
+				"_id": "5a24ba9c79bdbf1d2e7b4956",
+				"name": "Surya Prasanna",
+				"email": "s",
+				"username": "s",
+				"password": "$2a$10$e.SuNE8eMCt9XibF798WpupWe2xQYKHtQvIT0hC9WDCk2IG5z/RB.",
+				"__v": 0,
+				"created_at": "2017-12-04T03:01:48.536Z",
+				"topics": [],
+				"followers": [],
+				"following": []
+			},
+			"__v": 0,
+			"created_on": "2017-12-05T02:41:41.810Z",
+			"comments": [],
+			"answers": [],
+			"topics": [],
+			"followers": [{
+				"_id": "5a24ba9c79bdbf1d2e7b4956",
+				"name": "Surya Prasanna",
+				"email": "s",
+				"username": "s",
+				"password": "$2a$10$e.SuNE8eMCt9XibF798WpupWe2xQYKHtQvIT0hC9WDCk2IG5z/RB.",
+				"__v": 0,
+				"created_at": "2017-12-04T03:01:48.536Z",
+				"topics": [],
+				"followers": [],
+				"following": []
+			}],
+			"is_answered": false
+		},
+		{
+			"_id": "5a26078764d7ca2e76f16d91",
+			"updated_on": "2017-12-05T02:42:15.157Z",
+			"question": "sdsdsdsd",
+			"is_anonymous": false,
+			"user": {
+				"_id": "5a24ba9c79bdbf1d2e7b4956",
+				"name": "Surya Prasanna",
+				"email": "s",
+				"username": "s",
+				"password": "$2a$10$e.SuNE8eMCt9XibF798WpupWe2xQYKHtQvIT0hC9WDCk2IG5z/RB.",
+				"__v": 0,
+				"created_at": "2017-12-04T03:01:48.536Z",
+				"topics": [],
+				"followers": [],
+				"following": []
+			},
+			"__v": 5,
+			"created_on": "2017-12-05T02:42:15.157Z",
+			"comments": [
+				"5a261ee9f23b3445f19def1e",
+				"5a261f9cf23b3445f19def1f",
+				"5a261febf23b3445f19def20",
+				"5a262017f23b3445f19def21",
+				"5a262145a55ebc471b5a0489"
+			],
+			"answers": [],
+			"topics": [],
+			"followers": [{
+				"_id": "5a24ba9c79bdbf1d2e7b4956",
+				"name": "Surya Prasanna",
+				"email": "s",
+				"username": "s",
+				"password": "$2a$10$e.SuNE8eMCt9XibF798WpupWe2xQYKHtQvIT0hC9WDCk2IG5z/RB.",
+				"__v": 0,
+				"created_at": "2017-12-04T03:01:48.536Z",
+				"topics": [],
+				"followers": [],
+				"following": []
+			}],
+			"is_answered": false
+		}
+	],
+	"msg": "Successfully retrieved unanswered questions."
+}
+```
+#### Status Code
+- 200 Success
+- 500 Internal Server Error
+
+## 5. Get Question
+This api will get the question information. The request and response for this API are as follows:
+#### URL
+```sh
+http://localhost:3000/question/get?question_id=QID
+```
+#### Request Type
+```sh
+GET
+```
+#### Sample Request
+```sh
+http://localhost:3000/question/get?question_id=5a26078764d7ca2e76f16d91
+```
+#### Sample Response
+```sh
+{
+	"success": true,
+	"body": {
+		"_id": "5a26078764d7ca2e76f16d91",
+		"updated_on": "2017-12-05T02:42:15.157Z",
+		"question": "sdsdsdsd",
+		"is_anonymous": false,
+		"user": {
+			"_id": "5a24ba9c79bdbf1d2e7b4956",
+			"name": "Surya Prasanna",
+			"email": "s",
+			"username": "s",
+			"password": "$2a$10$e.SuNE8eMCt9XibF798WpupWe2xQYKHtQvIT0hC9WDCk2IG5z/RB.",
+			"__v": 0,
+			"created_at": "2017-12-04T03:01:48.536Z",
+			"topics": [],
+			"followers": [],
+			"following": []
+		},
+		"__v": 5,
+		"created_on": "2017-12-05T02:42:15.157Z",
+		"comments": [{
+			"_id": "5a262145a55ebc471b5a0489",
+			"doc_id": "5a26078764d7ca2e76f16d91",
+			"doc": "questions",
+			"comment": "Ramayan1",
+			"user": {
+				"_id": "5a24ba9c79bdbf1d2e7b4956",
+				"name": "Surya Prasanna",
+				"email": "s",
+				"username": "s",
+				"password": "$2a$10$e.SuNE8eMCt9XibF798WpupWe2xQYKHtQvIT0hC9WDCk2IG5z/RB.",
+				"__v": 0,
+				"created_at": "2017-12-04T03:01:48.536Z",
+				"topics": [],
+				"followers": [],
+				"following": []
+			},
+			"__v": 0,
+			"created_on": "2017-12-05T04:32:05.585Z"
+		}],
+		"answers": [],
+		"topics": [],
+		"followers": [{
+			"_id": "5a24ba9c79bdbf1d2e7b4956",
+			"name": "Surya Prasanna",
+			"email": "s",
+			"username": "s",
+			"password": "$2a$10$e.SuNE8eMCt9XibF798WpupWe2xQYKHtQvIT0hC9WDCk2IG5z/RB.",
+			"__v": 0,
+			"created_at": "2017-12-04T03:01:48.536Z",
+			"topics": [],
+			"followers": [],
+			"following": []
+		}],
+		"is_answered": false
+	},
+	"msg": "Successfully retrieved question."
+}
+```
+#### Status Code
+- 200 Success
+- 500 Internal Server Error
 
 # Answer APIs
 
@@ -284,8 +485,8 @@ POST
     "name" : "Great war started in 1914 and lasted for 3 years!",
     "question_id" : "5a03d857ba9a7a01f2b69c8d"
 }
-
 ```
+
 #### Sample Response
 ```sh
 {
@@ -299,8 +500,12 @@ POST
     },
     "msg": "Successfully saved answer to db"
 }
-
 ```
+#### Status Codes
+- 200 Success
+- 400 Bad Request
+- 500 Internal Server Error
+
 ## 2. Edit an Answer
 To edit/modify an existing answer posted you. The request and response for this API are as follows:
 #### URL
@@ -325,8 +530,11 @@ POST
     "success": true,
     "msg": "Updated Succesfully"
 }
-
 ```
+#### Status Codes
+- 200 Success
+- 403 Forbidden
+- 500 Internal Server Error
 
 # Follow/Unfollow APIs
 
@@ -374,8 +582,13 @@ POST
     },
     "msg": "Successfully followed the question."
 }
-
 ```
+
+#### Status Codes
+- 200 Success
+- 400 Bad Request
+- 500 Internal Server Error
+
 ## 2. Follow Topic
 To follow a topic. The request and response for this API are as follows:
 #### URL
@@ -421,6 +634,11 @@ POST
     "msg": "Successfully followed the question."
 }
 ```
+#### Status Codes
+- 200 Success
+- 400 Bad Request
+- 500 Internal Server Error
+
 ## 3. Follow User
 To follow a user. The request and response for this API are as follows:
 ### URL
@@ -466,6 +684,11 @@ POST
     "msg": "Successfully followed the question."
 }
 ```
+#### Status Codes
+- 200 Success
+- 400 Bad Request
+- 500 Internal Server Error
+
 ## 4. Unfollow Question
 To unfollow a question. The request and response for this API are as follows:
 #### URL
@@ -511,6 +734,11 @@ POST
     "msg": "Successfully followed the question."
 }
 ```
+#### Status Codes
+- 200 Success
+- 400 Bad Request
+- 500 Internal Server Error
+
 ## 5. Unfollow Topic
 To unfollow a topic. The request and response for this API are as follows:
 #### URL
@@ -556,6 +784,11 @@ POST
     "msg": "Successfully followed the question."
 }
 ```
+#### Status Codes
+- 200 Success
+- 400 Bad Request
+- 500 Internal Server Error
+
 ## 6. Unfollow User
 To unfollow a user. The request and response for this API are as follows:
 #### URL
@@ -601,6 +834,10 @@ POST
     "msg": "Successfully followed the question."
 }
 ```
+#### Status Codes
+- 200 Success
+- 400 Bad Request
+- 500 Internal Server Error
 
 # Comments APIs
 
@@ -621,8 +858,8 @@ POST
     "question_id": "5a1cb4b38b9b2103f6cce1aa",
     "comment" : "do i have to give full name?"
 }
-
 ```
+
 #### Sample Response
 ```sh
 {
@@ -637,8 +874,12 @@ POST
     },
     "msg": "successfully posted comment for question"
  }
-
 ```
+#### Status Codes
+- 200 Success
+- 400 Bad Request
+- 500 Internal Server Error
+
 ## 2. Comment on answer
 To comment on an answer to a question. The request and response for this API are as follows:
 #### URL
@@ -657,7 +898,6 @@ POST
     "answer_id": "5a1cb7ce8b9b2103f6cce1af",
     "comment" : "This is a really good answer."
 }
-
 ```
 #### Sample Response
 ```sh
@@ -674,3 +914,151 @@ POST
     "msg": "successfully posted comment for question"
  }
 ```
+#### Status Codes
+- 200 Success
+- 400 Bad Request
+- 500 Internal Server Error
+
+
+# Topics APIs
+
+## 1. Create a topic
+This api let you create a new topic. The request and response for this API are as follows:
+#### URL
+```sh
+http://localhost:3000/topic/create
+```
+#### Request Type
+```sh
+POST
+```
+#### Sample Request
+```sh
+{
+    "topic" : "History"
+}
+```
+#### Sample Response
+```sh
+{
+	"success": true,
+	"body": {
+		"__v": 0,
+		"topic": "DC Comics",
+		"_id": "5a265dfd078dc07b83aae2da",
+		"created_on": "2017-12-05T08:51:09.189Z",
+		"followers": []
+	},
+	"msg": "Successfully created topic."
+}
+```
+#### Status Codes
+- 200 Success
+- 400 Bad Request
+- 500 Internal Server Error
+
+## 2. Get a Topic
+This api retrieves a single topic from the database. The request and response for this API are as follows:
+#### URL
+```sh
+http://localhost:3000/topic/get?topic_ic=TOPIC_ID
+```
+#### Request Type
+```sh
+GET
+```
+#### Sample Request
+```sh
+http://localhost:3000/topic/get?topic_ic=5a265dfd078dc07b83aae2da
+```
+#### Sample Response
+```sh
+{
+	"success": true,
+	"body": {
+		"_id": "5a265dfd078dc07b83aae2da",
+		"topic": "DC Comics",
+		"__v": 0,
+		"created_on": "2017-12-05T08:51:09.189Z",
+		"followers": []
+	},
+	"msg": "Successfully retrieved topic."
+}
+```
+#### Status Codes
+- 200 Success
+- 400 Bad Request
+- 500 Internal Server Error
+
+## 3. Get all Topics
+This api retrieves all the topics present in the database. The request and response for this API are as follows:
+#### URL
+```sh
+http://localhost:3000/topic/all
+```
+#### Request Type
+```sh
+GET
+```
+#### Sample Request
+```sh
+http://localhost:3000/topic/all
+```
+#### Sample Response
+```sh
+{
+	"success": true,
+	"body": [{
+			"_id": "5a1b2653fc2b9c32c37d13ea",
+			"topic": "Marvel",
+			"__v": 0,
+			"created_on": "2017-11-26T20:38:43.867Z",
+			"followers": []
+		},
+		{
+			"_id": "5a1b265cfc2b9c32c37d13eb",
+			"topic": "Greek Mythology",
+			"__v": 1,
+			"created_on": "2017-11-26T20:38:52.950Z",
+			"followers": []
+		},
+		{
+			"_id": "5a1b2662fc2b9c32c37d13ec",
+			"topic": "Norse Mythology",
+			"__v": 0,
+			"created_on": "2017-11-26T20:38:58.288Z",
+			"followers": []
+		},
+		{
+			"_id": "5a1b271cfc2b9c32c37d13ed",
+			"topic": "History",
+			"__v": 28,
+			"created_on": "2017-11-26T20:42:04.446Z",
+			"followers": [{
+				"_id": "5a26467613c4ad63bfbc9880",
+				"name": "prasanna",
+				"email": "prasanna",
+				"username": "prasanna",
+				"password": "$2a$10$AlMEb4QtcWatUl1mZWbC6eorSBldbnKJe3qWnVIXjzkFUTqPOrGqi",
+				"__v": 1,
+				"created_at": "2017-12-05T07:10:46.936Z",
+				"topics": ["5a1b2653fc2b9c32c37d13ea", "5a1b2662fc2b9c32c37d13ec", "5a1b271cfc2b9c32c37d13ed", "5a1b271cfc2b9c32c37d13ed"],
+				"followers": [],
+				"following": []
+			}]
+		},
+		{
+			"_id": "5a1b2725fc2b9c32c37d13ee",
+			"topic": "DC Comics",
+			"__v": 0,
+			"created_on": "2017-11-26T20:42:13.318Z",
+			"followers": []
+		}
+	],
+	"msg": "Successfully retrieved topics."
+}
+```
+#### Status Codes
+- 200 Success
+- 400 Bad Request
+- 500 Internal Server Error
