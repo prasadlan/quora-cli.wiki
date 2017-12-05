@@ -43,7 +43,9 @@ Home page is the live feed page where the user can view the list of questions an
 * Ask a new question.
 * Select from a list of top topics to view questions only related to that topic.
 * Search for a question based on the question text.
+
 ![](https://github.com/prasadlan/quora-cli/blob/bug-fix-search-ui/gifs/home.gif)
+
 ## Ask Question
 Ask question feature is where user can post a new question. This is present as the top element on the Home page, above the list of questions feed.
 
