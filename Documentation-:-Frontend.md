@@ -8,7 +8,7 @@
 7. [Downvote](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#downvote)
 8. [Comment](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#comment)
 9. [Search](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#search)
-10.[Logout](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#logout)
+10. [Logout](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#logout)
 
 ## SignUp
 Create a new account by signing up a new user by following the steps shown below.
