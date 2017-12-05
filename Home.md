@@ -1,4 +1,4 @@
-# Welcome to the Quora wiki!
+### Welcome to the Quora wiki!
 
 ## Description
 
