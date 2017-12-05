@@ -66,12 +66,6 @@ Answer feature is a separate page where you can find a list of questions from th
 
 Your answer can be seen on by other users who follow the topic the question belongs to on their home or question page.
 
-## Follow/Unfollow
-Follow/Unfollow is a feature on home, question and answer pages. You can follow a question and in turn the answers posted under it. 
-
-1. Click <kbd>Follow</kbd> link to follow a question.
-2. Click <kbd>Following</kbd> link to unfollow a question.
-
 ## Comment
 Comment is feature on home and question pages. On home page you can comment on an answer to a question. On question page you can comment on the question itself.
 
@@ -91,15 +85,6 @@ Search is a feature available in all pages where you can search for a specific q
 3. If you want a list of questions which contain the text from search bar, click on <kbd>Search</kbd> icon.
 
 You will be redirected to question page if you choose `step 2`. You will be redirected to a search page with list of questions if you choose `step 3`.
-
-## Filter Questions Based on Topic
-
-You can find a finite set of topics bookmarked on your home page. You can filter questions based on their topic.
-
-1. Click on any topic from left sub menu to get topic specific questions.
-2. If topic not present in sub menu:
-   1. Enter the topic text in input box that reads `Search For Topics`.
-   2. Click on the topic from autocomplete list overview.
 
 ## Logout
 
