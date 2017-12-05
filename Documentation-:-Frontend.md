@@ -4,9 +4,10 @@
 3. [Home](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#home)
 4. [Ask Question](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#ask-question)
 5. [Answer](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#answer)
-6. [Comment](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#comment)
-7. [Search](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#search)
-8. [Logout](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#logout)
+6. [Downvote](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#downvote)
+7. [Comment](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#comment)
+8. [Search](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#search)
+9. [Logout](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#logout)
 
 ## SignUp
 Create a new account by signing up a new user by following the steps shown below.
@@ -64,6 +65,9 @@ Answer feature is a separate page where you can find a list of questions from th
 3. Click on <kbd>Submit Answer</kbd> button to submit your answer for the question.
 
 Your answer can be seen on by other users who follow the topic the question belongs to on their home or question page.
+
+## Downvote
+
 
 ## Comment
 Comment is feature on home and question pages. On home page you can comment on an answer to a question. On question page you can comment on the question itself.
