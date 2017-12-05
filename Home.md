@@ -2,7 +2,7 @@
 
 This is website that mocks Quora.
 
-##Technologies used:
+## Technologies used:
 
 ### Frontend
 1. Angular
