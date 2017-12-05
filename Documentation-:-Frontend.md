@@ -7,9 +7,7 @@
 6. [Follow/Unfollow](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#followunfollow)
 7. [Comment](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#comment)
 8. [Search](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#search)
-9. [Filter Questions Based on Topic](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#filter-questions-based-on-topic)
-10. [Profile](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#profile)
-11. [Logout](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#logout)
+9. [Logout](https://github.com/prasadlan/quora-cli/wiki/Documentation-:-Frontend#logout)
 
 ## SignUp
 Create a new account by signing up a new user by following the steps shown below.
