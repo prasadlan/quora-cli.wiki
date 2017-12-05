@@ -18,7 +18,7 @@ Create a new account by signing up a new user by following the steps shown below
 4. Enter a password
 5. Click <kbd>Sign Up</kbd> button to create an account for the user.
 
-![](https://github.com/prasadlan/quora-cli/blob/ask-question/gifs/signup.gif)
+![](https://github.com/prasadlan/quora-cli/blob/bug-fix-search-ui/gifs/signup.gif)
 
 Do not forget these credentials as you will need them again to login !
 
@@ -29,7 +29,7 @@ Login using the account created above.
 2. Enter password `password`.
 3. Click <kbd>Login</kbd> button to log in.
 
-![](https://github.com/prasadlan/quora-cli/blob/ask-question/gifs/login.gif)
+![](https://github.com/prasadlan/quora-cli/blob/bug-fix-search-ui/gifs/login.gif)
 
 Invalid credentials will not allow the user to login. Make sure you enter the correct username-password combination.
 
@@ -43,13 +43,15 @@ Home page is the live feed page where the user can view the list of questions an
 * Ask a new question.
 * Select from a list of top topics to view questions only related to that topic.
 * Search for a question based on the question text.
-
+![](https://github.com/prasadlan/quora-cli/blob/bug-fix-search-ui/gifs/home.gif)
 ## Ask Question
 Ask question feature is where user can post a new question. This is present as the top element on the Home page, above the list of questions feed.
 
 1. Enter question text that needs to be answered.
 2. Select the topic the question belongs to. If topic is not available, enter a topic in the field provided.
 3. Click on <kbd>Ask Question</kbd> button to submit the question.
+
+![](https://github.com/prasadlan/quora-cli/blob/bug-fix-search-ui/gifs/question.gif)
 
 The question asked can now be seen on the `Home` page of all users who follow the topic.
 
@@ -100,5 +102,7 @@ You can find a finite set of topics bookmarked on your home page. You can filter
 ## Profile
 
 ## Logout
+
+![](https://github.com/prasadlan/quora-cli/blob/bug-fix-search-ui/gifs/logout.gif)
 
 Logout of the application by clicking on the user icon on top right of page and then clicking on <kbd>Logout</kbd> menu item.
